@@ -24,6 +24,6 @@
 
 ### 📋 Status da Wiki & Projetos
 
-* 🔄 **Fazendo:** Documentação das rotinas de migração de dados (ETL) e estruturação dos repositórios ativos.
-* 📌 **A fazer:** Padronização dos guias de deploy, inclusão dos próximos sistemas legados e mapeamento de bancos.
-* ✅ **Feito:** Criação da wiki corporativa, configuração da infraestrutura base e publicação do primeiro projeto.
+* 🔄 Fazendo: Mapeamento, instalação e atualização da VM; extração de dados do sistema Control na VM e documentação das rotinas de migração de dados (ETL).
+* 📌 A fazer: Estruturação da camada prata do control_bi; padronização dos guias de deploy, inclusão dos próximos sistemas legados e mapeamento de bancos.
+* ✅ Feito: Integração Docusign → Jestor; criação da wiki corporativa, configuração da infraestrutura base e publicação do primeiro projeto.
