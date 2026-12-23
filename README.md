@@ -17,13 +17,17 @@
   <img width="12" />
   <img src="https://cdn.simpleicons.org/ubuntu/E95420" height="40" alt="ubuntu logo"  />
   <img width="12" />
-  <img src="https://cdn.simpleicons.org/apache/D22128" height="40" alt="apache logo"  />
+  <img src="https://cdn.simpleicons.org/apacheairflow/017CEE" height="40" alt="apache airflow logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/apachesuperset/20A6C9" height="40" alt="apache superset logo"  />
+  <img width="12" />
+  <img src="https://cdn.simpleicons.org/git/F05032" height="40" alt="git logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/cloudflare/F38020" height="40" alt="cloudflare logo"  />
 </div>
 
 ### 📋 Status da Wiki & Projetos
 
-* 🔄 Fazendo: Mapeamento, instalação e atualização da VM; extração de dados do sistema Control na VM e documentação das rotinas de migração de dados (ETL).
-* 📌 A fazer: Estruturação da camada prata do control_bi; padronização dos guias de deploy, inclusão dos próximos sistemas legados e mapeamento de bancos.
-* ✅ Feito: Integração Docusign → Jestor; criação da wiki corporativa, configuração da infraestrutura base e publicação do primeiro projeto.
+* 🔄 **Fazendo:** carga histórica dos dados do sistema Control na camada raw do `control_bi` (API Data Lake, 4 licenças) e documentação da extração (`extracao_control.md`).
+* 📌 **A fazer:** carga incremental e conferência periódica no Airflow; estruturação da camada curated do `control_bi`; cópia externa dos backups; publicação do Superset com domínio e HTTPS (Cloudflare); padronização dos guias de deploy, inclusão dos próximos sistemas legados e mapeamento de bancos.
+* ✅ **Feito:** mapeamento, instalação e configuração da VM do BI (PostgreSQL, Airflow, Superset e backups); levantamento das 223 tabelas da API Control; integração Docusign → Jestor rodando na VM; criação da wiki corporativa, configuração da infraestrutura base e publicação do primeiro projeto.
